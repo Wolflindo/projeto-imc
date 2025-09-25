@@ -1,0 +1,94 @@
+
+*{
+    margin: 0;
+}
+
+body{
+    background-color: #003366;
+    height: 100vh;/*unidade de medidabaseada no navegador */
+
+    display: flex;
+    justify-content: center;/*alinhamento horizontal*/
+    align-items: center; /*alinhamento vertical*/
+    font-family: Arial, Helvetica, sans-serif;
+}    
+
+h1{
+    color: #333333;
+    font-size: 40px;
+}
+
+p,label{
+    color: #666666;
+}
+.principal{
+    /*background-color: white;*/
+    width: 90%;/* largura*/
+    max-width: 1000px;/*largura*/
+    height: 560px;/* altura*/
+    background-image: url(../img/background.jpg);
+    display: flex;
+    align-items: center;
+}
+
+.conteudo{
+    margin-left: 50px;
+}
+img{
+    margin-bottom: 35px;
+}
+
+form{
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+.conteudo img{
+    margin-bottom: 30px;
+}
+
+.conteudo form{
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.conteudo input{
+    width: 100%;
+    height: 30px;
+    margin-bottom: 15px;
+}
+button{
+    background-color: #003366;
+    color: #ffffff;
+    width: 200px;
+    height: 30px;
+    border: none;
+
+}
+
+.conteudo button:hover{
+    background-color: red;
+    cursor:pointer;
+}
+
+.conteudo a{
+    color: #003366;
+    
+}
+
+#resposta{
+      margin-bottom: 20px;
+
+
+}
+
+/*  condicional no css (media querie)*/
+
+@media (max-width: 500px){
+
+    h1{
+        font-size: 24px;
+    }
+    .conteudo input{
+        width: 70%;
+    }
+}
